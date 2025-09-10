@@ -11,5 +11,6 @@ config_version=5
 [application]
 
 config/name="un 2d game"
+run/main_scene="uid://c1jg8syduhmii"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://icon.svg"

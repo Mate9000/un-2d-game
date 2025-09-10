@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://c1jg8syduhmii"]
+
+[ext_resource type="PackedScene" uid="uid://dhthftogqrwk" path="res://Scenes/Player.tscn" id="1_gl6un"]
+[ext_resource type="Script" uid="uid://dysabycekko1" path="res://Scenes/player.gd" id="2_j5yw3"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_kldst"]
+distance = -140.0
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+offset = Vector2(575, 325)
+
+[node name="Player" parent="." instance=ExtResource("1_gl6un")]
+script = ExtResource("2_j5yw3")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("WorldBoundaryShape2D_kldst")
