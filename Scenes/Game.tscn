@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://c1jg8syduhmii"]
 
 [ext_resource type="PackedScene" uid="uid://dhthftogqrwk" path="res://Scenes/Player.tscn" id="1_gl6un"]
-[ext_resource type="Script" uid="uid://dysabycekko1" path="res://Scenes/player.gd" id="2_j5yw3"]
+[ext_resource type="Texture2D" uid="uid://bkv887mly2kkn" path="res://icon.svg" id="2_gl6un"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_kldst"]
 distance = -140.0
@@ -12,9 +12,13 @@ distance = -140.0
 offset = Vector2(575, 325)
 
 [node name="Player" parent="." instance=ExtResource("1_gl6un")]
-script = ExtResource("2_j5yw3")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(2, 99)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
 shape = SubResource("WorldBoundaryShape2D_kldst")
+
+[node name="Icon" type="Sprite2D" parent="."]
+position = Vector2(366, 137)
+texture = ExtResource("2_gl6un")
